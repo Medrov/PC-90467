@@ -1,0 +1,10 @@
+J=5, M=80 radial cutoff below 2^-101
+J=14, M=150 radial cutoff below 2^-248
+J=22, M=190 radial cutoff below 2^-295
+325 exact even Legendre products checked through input degree 48
+Green row l=0 bounded by 1.38 3.14 2.62 .64 1.28
+Green row l=2 bounded by 1.21 2.46 1.99 .556 1.37
+All 26 multiplier norm enclosures overlap
+All 3168 signed projected angular entries overlap
+Multiplier prefix, angular norm 0, t=3/4 [1.41758236360841919725376 +/- 7.80e-25]
+Multiplier prefix, angular norm 1, t=3/4 [0.823216579200785731923074 +/- 4.17e-25]

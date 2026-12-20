@@ -1,0 +1,15 @@
+Kernel replay, one module per invocation
+replaying Tables
+replaying Arithmetic
+replaying Gauge
+replaying Geometry
+replaying Index
+replaying Root
+replaying Majorant
+replaying Split
+replaying Transfer
+replaying Series
+replaying Dot
+replaying Result
+replaying HighModes
+Replay exit code 0

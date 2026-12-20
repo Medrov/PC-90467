@@ -1,0 +1,19 @@
+Elaborating Tables
+Elaborating Arithmetic
+'StandingWave.Numeric.trace_all' depends on axioms: [propext]
+'StandingWave.Numeric.charge_all' depends on axioms: [propext]
+'StandingWave.Numeric.charge_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborating Gauge
+Elaborating Geometry
+Elaborating Index
+Elaborating Root
+Elaborating Majorant
+Elaborating Split
+Elaborating Transfer
+Elaborating Series
+Elaborating Dot
+Elaborating Result
+'StandingWave.exists_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StandingWave.verified_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StandingWave.pc90467' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StandingWave.HighModes.tail_charge' depends on axioms: [propext, Classical.choice, Quot.sound]

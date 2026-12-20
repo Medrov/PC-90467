@@ -1,0 +1,7 @@
+Velocity identities checked: 299 largest absolute residual bound [6.2446127e-27 +/- 1.18e-35]
+n 5.188543 t [0.74999980347259193 +/- 5.01e-19] log-radius error [5.55600945671e-6 +/- 1.24e-18]
+  mu 0 radius [0.84680 +/- 5.88e-6]
+  mu 1 radius [0.96102 +/- 6.85e-6]
+n 6.87 t [0.42779776969306522 +/- 1.97e-18] log-radius error [9.84191754921e-18 +/- 1.52e-31]
+  mu 0 radius [0.6464934692999 +/- 1.43e-14]
+  mu 1 radius [0.6875436056238 +/- 3.23e-14]

@@ -1,0 +1,91 @@
+PC-90467 | Contributor verification for expert review
+There is no official checking program for this problem.
+
+=== sources ===
+Verified 46fb8101b53e1afd334449a278a943021c31a802 kernel.py field.py prefix.py
+
+=== rebuild ===
+Reproduced w22.json
+Reproduced h80.json
+
+=== verify ===
+K [4.49340945790906417530788 +/- 9.28e-25] K/sqrt(T) [5.18854232020601716572183 +/- 1.42e-24]
+Green 0 [1.37652752791 +/- 3.61e-12] [3.11611742770 +/- 8.13e-13] [2.60932923003 +/- 4.96e-12] [0.635982445307 +/- 1.95e-13] [1.27196489061 +/- 4.39e-12]
+Green 2 [1.20802176989 +/- 5.65e-13] [2.45065963997 +/- 1.38e-12] [1.98821061242 +/- 4.58e-12] [0.555519599548 +/- 1.27e-13] [1.36073956101 +/- 2.47e-12]
+Rhat [0.87564140898664625065190 +/- 1.58e-24]
+norm of prefix forcing remainder [0.00012379228037828963529923 +/- 4.87e-27]
+H [0.10408514249180955033950 +/- 3.16e-24]
+d [0.22677408626577390968401 +/- 1.84e-24]
+q [0.61980423883276394761046 +/- 4.62e-24]
+C* [1.4201039663597762389792 +/- 7.17e-24]
+A* [0.86743702056230563497818 +/- 4.36e-24]
+DH [109.03313238316118111339 +/- 3.75e-21]
+Dd [5.9031908392757450046505 +/- 2.72e-23]
+Dq [0.10463063681597034486675 +/- 4.48e-24]
+adjoint slack [8.0888647685311875347867e-6 +/- 1.26e-29]
+V(T) [1.5581774998894132958511 +/- 3.69e-23]
+V[<N](T) [1.5581646093374484827071 +/- 2.69e-24]
+T times prefix remainder [9.6679139736098580256074e-6 +/- 3.32e-30]
+max charge [1.2900091678497814158445 +/- 5.95e-24]
+tail ratio [0.97824900252468034857849 +/- 1.24e-25]
+weighted tail [0.00088042410227221231372064 +/- 8.89e-28]
+PASS: radial bounds, analytic majorants, 41 transfer and 82 angular rows, Lean table match
+
+=== lemmas ===
+J=5, M=80 radial cutoff below 2^-101
+J=14, M=150 radial cutoff below 2^-248
+J=22, M=190 radial cutoff below 2^-295
+325 exact even Legendre products checked through input degree 48
+Green row l=0 bounded by 1.38 3.14 2.62 .64 1.28
+Green row l=2 bounded by 1.21 2.46 1.99 .556 1.37
+All 26 multiplier norm enclosures overlap
+All 3168 signed projected angular entries overlap
+Multiplier prefix, angular norm 0, t=3/4 [1.41758236360841919725376 +/- 7.80e-25]
+Multiplier prefix, angular norm 1, t=3/4 [0.823216579200785731923074 +/- 4.17e-25]
+
+=== instance ===
+Velocity identities checked: 299 largest absolute residual bound [6.2446127e-27 +/- 1.18e-35]
+n 5.188543 t [0.74999980347259193 +/- 5.01e-19] log-radius error [5.55600945671e-6 +/- 1.24e-18]
+  mu 0 radius [0.84680 +/- 5.88e-6]
+  mu 1 radius [0.96102 +/- 6.85e-6]
+n 6.87 t [0.42779776969306522 +/- 1.97e-18] log-radius error [9.84191754921e-18 +/- 1.52e-31]
+  mu 0 radius [0.6464934692999 +/- 1.43e-14]
+  mu 1 radius [0.6875436056238 +/- 3.23e-14]
+
+=== lean ===
+Elaborating Tables
+Elaborating Arithmetic
+'StandingWave.Numeric.trace_all' depends on axioms: [propext]
+'StandingWave.Numeric.charge_all' depends on axioms: [propext]
+'StandingWave.Numeric.charge_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborating Gauge
+Elaborating Geometry
+Elaborating Index
+Elaborating Root
+Elaborating Majorant
+Elaborating Split
+Elaborating Transfer
+Elaborating Series
+Elaborating Dot
+Elaborating Result
+'StandingWave.exists_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StandingWave.verified_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StandingWave.pc90467' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StandingWave.HighModes.tail_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== replay ===
+Kernel replay, one module per invocation
+replaying Tables
+replaying Arithmetic
+replaying Gauge
+replaying Geometry
+replaying Index
+replaying Root
+replaying Majorant
+replaying Split
+replaying Transfer
+replaying Series
+replaying Dot
+replaying Result
+replaying HighModes
+Replay exit code 0
